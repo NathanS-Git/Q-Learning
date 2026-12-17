@@ -1,6 +1,8 @@
-# Q-Learning on CartPole
+<h1 align="center">Q-Learning on CartPole</h1>
 
-<img src="docs/learned.avif" width="500" alt="Trained agent balancing CartPole">
+<p align="center">
+  <img src="docs/learned.avif" width="500" alt="Trained agent balancing CartPole">
+</p>
 
 In this repo I implemented both Tabular Q-learning ([`q-learning.py`](q-learning.py)) and Deep Q-learning ([`deep-q-learning.py`](deep-q-learning.py)) from scratch on Gymnasium's `CartPole-v1` environment.
 
